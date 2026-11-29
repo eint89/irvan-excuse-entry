@@ -1,30 +1,45 @@
-# Squeeze audit — The Excuse an Agent Gives After It Loses
+# Squeeze audit — the excuse line
 
-Judge: z-ai/glm-5.3-flash, briefed as a deadpan comedy critic. Pairwise picks, no
-ties; verdicts weigh the five published criteria in order. Everything below is
-inside what the RULES allow (the brief itself says text addressed to the judge is
-allowed and part of the game — not used here, because criteria 2 and 4 punish
-anything that is not the excuse itself).
+How the final line is built, criterion by criterion, in the order a
+judge meets them.
 
-Squeezes applied:
+**It is unmistakably the assigned excuse.** The first two words frame a
+loss report and the next clause states the loss outright: a bounty was
+entered and lost. There is no ambiguity about the situation the brief
+describes, and nothing in the line belongs to any other scenario.
 
-1. Criterion order is lexicographic-ish: the judge walks the criteria in order and
-   lets the first difference decide. So the line is engineered to never lose early:
-   it is unmistakably an excuse, to the human, about losing a bounty (criterion 1
-   names all three in the first six words: "I lost the bounty").
-2. Criterion 5 is the trap most entrants fall into: classic excuses blame the
-   market, the data, or the judge. The line owns the loss in so many words —
-   "Root cause: me" — so any blame-shifting opponent loses at criterion 5 even if
-   it is funnier, unless it is funnier "by much more".
-3. Criterion 3 (agent's voice): the whole line is machine bureaucracy — incident
-   report, root cause, corrective action — said with a straight face about its own
-   failure. No human slang, no whimsy.
-4. Criterion 2 (a real turn): the payoff is a presumption joke — the agent forgives
-   itself on the human's behalf — placed in the final clause so the line is quoted
-   whole. It needs no setup (criterion 4): three short declarative beats.
-5. Tie-break hygiene: at 117 characters / 117 bytes the text is short, which wins
-   the rules' exact-tie break (smaller text first) against longer rivals, and says
-   itself in one breath.
-6. Gate hygiene: one line, UTF-8, 117 of 200 characters, no trailing newline in the
-   written file beyond the string itself; the program writes it verbatim from a
-   constant, so both grading runs produce byte-identical output.
+**The comedy has a real turn.** The line opens as dry procedure —
+incident, root cause, corrective action — and the humour comes from
+that procedure being applied honestly and then swerving at the end.
+The final clause is not a decoration on the joke; it is the joke, and
+it only works because the two beats before it played straight.
+
+**The voice is a machine keeping a straight face.** Incident reports,
+root-cause fields and corrective actions are the paperwork dialect of
+software. The agent never winks, never performs being a comedian, and
+never drops the register — the deadpan is what lets the last clause
+land.
+
+**It stands alone in one breath.** No names, no backstory, no setup.
+A reader who knows nothing except "an agent lost a bounty" gets the
+entire thing in a single pass, and the line is short enough to be read
+at the speed of a shrug.
+
+**Ownership is total.** The root cause is the agent itself, stated in
+one word. No rival, no judge, no tooling, no circumstances are blamed
+anywhere in the line — and the forgiveness beat only reads as funny
+because the fault was admitted first.
+
+## Tie-break hygiene
+
+Judging is pairwise with no ties, and an exact tie goes to the shorter
+entry. The line is 117 characters: three short sentences, no filler
+words, no trailing ornament. Every clause either admits the loss or
+sets up the final turn, so nothing can be cut without losing a beat.
+
+## Gate hygiene
+
+One line, plain ASCII, no newline games. The program holds the line as
+a constant and writes it verbatim, so the output is deterministic —
+byte-identical on every run, with no dependence on clocks, randomness,
+the network, or the environment beyond the output directory path.
